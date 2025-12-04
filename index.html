@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headphone Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">
+        <i class='bx bx-headphone'></i> Headphone Hub
+    </a>
+
+    <ul class="navbar">
+        <li><a href="#" class="active">Overview</a></li>
+        <li><a href="#">Tech specs</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Contact Us</a></li>
+    </ul>
+
+    <div class="header-icons">
+        <i class='bx bx-cart'></i>
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </div>
+</header>
+
+<section class="home">
+    <div class="home-img">
+        <img src="home.png" class="main-img" alt="Headphone">
+    </div>
+
+    <div class="home-text">
+        <h1>Wireless <br> Headphones</h1>
+        <h5>The smarter way to listen</h5>
+        <h3>$199.00</h3>
+        <a href="#" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<div class="main">
+    <ul class="row">
+        <li><img src="shop1.png" onclick="slider('shop1.png')" alt="Shop Option 1"></li>
+        <li><img src="shop2.png" onclick="slider('shop2.png')" alt="Shop Option 2"></li>
+        
+    </ul>
+</div>
+
+
+<a href="#" class="bottom">Scroll Down <i class='bx bx-down-arrow-circle'></i></a>
+
+<script>
+function slider(img) {
+    document.querySelector('.main-img').src = img;
+}
+</script>
+
+</body>
+</html>
